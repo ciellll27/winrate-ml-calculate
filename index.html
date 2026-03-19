@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penghitung Winrate Mobile Legends</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Kalkulator Winrate</h1>
+    <p>Hitung berapa match lagi yang harus kamu menangkan untuk capai target winrate idamanmu.</p>
+
+    <form id="winrate-form">
+      <div class="input-group">
+        <label for="total-matches">Total Match Saat Ini:</label>
+        <input type="number" id="total-matches" placeholder="Contoh: 350" required>
+      </div>
+
+      <div class="input-group">
+        <label for="current-wr">Total WR Sekarang (%):</label>
+        <input type="number" id="current-wr" step="0.1" placeholder="Contoh: 55.5" required>
+      </div>
+
+      <div class="input-group">
+        <label for="desired-wr">Target WR Idaman (%):</label>
+        <input type="number" id="desired-wr" step="0.1" placeholder="Maksimal: 99.9" required>
+      </div>
+
+      <button type="submit">Hitung Sekarang</button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

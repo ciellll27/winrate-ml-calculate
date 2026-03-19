@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  /* Bikin gradasi kuning khas MLBB */
+  background: linear-gradient(135deg, #f4c531 0%, #dca816 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 400px; /* Ukuran pas buat HP & PC */
+  padding: 2.5em 2em;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 1.8em;
+  color: #23234c;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.container p {
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+  color: #6b6b83;
+  line-height: 1.5;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 1.2rem;
+}
+
+.container label {
+  display: block;
+  font-size: 0.9em;
+  font-weight: 500;
+  color: #23234c;
+  margin-bottom: 0.5em;
+}
+
+.container input {
+  font-size: 1em;
+  font-weight: 600;
+  width: 100%;
+  color: #23234c;
+  padding: 0.8em 1em;
+  border: 2px solid #e2e2e2;
+  border-radius: 0.5rem;
+  background-color: #f9f9fb;
+  transition: all 0.3s ease;
+}
+
+.container input:focus {
+  border-color: #f4c531;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(244, 197, 49, 0.2);
+  outline: none;
+}
+
+/* Hide Number Arrows */
+.container input[type="number"] {
+  -moz-appearance: textfield;
+}
+.container input[type="number"]::-webkit-outer-spin-button,
+.container input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.container button {
+  width: 100%;
+  font-size: 1.1em;
+  font-weight: 600;
+  background-color: #f4c531;
+  border: none;
+  border-radius: 0.5em;
+  color: #23234c;
+  padding: 0.8em;
+  cursor: pointer;
+  margin-top: 1em;
+  transition:
+    transform 0.2s,
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.container button:hover {
+  background-color: #e3b400;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(227, 180, 0, 0.3);
+}
+
+/* Styling untuk Box Hasil */
+#result {
+  margin-top: 1.5em;
+  font-size: 0.95em;
+  font-weight: 500;
+  color: #23234c;
+  background-color: #f4f4f9;
+  border: 1px dashed #c0c0d1;
+  padding: 1em;
+  border-radius: 0.5rem;
+  display: none; /* Disembunyikan sebelum ada hasil */
+}
+
+/* Animasi saat hasil muncul */
+#result.show {
+  display: block;
+  animation: fadeInDown 0.4s ease forwards;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
